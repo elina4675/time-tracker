@@ -1,3 +1,4 @@
+cat > README.md << 'EOF'
 # Time Tracker
 
 A simple time tracking app where you can log work hours on different projects and see your history
